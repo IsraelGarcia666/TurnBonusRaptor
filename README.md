@@ -191,3 +191,15 @@ I am pleased with the functionality, responsive layout and the practical connect
 The video will show the live application, a new product in the Rate Book, adding work entries, automatic bonus calculations, validation, the Workasaurus warning, monthly/weekly summaries, and responsive design.
 
 [def]: https://laureauas-my.sharepoint.com/:v:/g/personal/isg00005_laurea_fi/IQA544DIqy-IQ5gz4u9D6BKhATkN7Xl4jyDb5K-yFrP35HQ?e=X214wa
+
+## Copyright and Licensing
+
+Copyright © 2026 Israel Garcia Real. All rights reserved.
+
+This repository remains publicly accessible for portfolio and educational
+purposes. See [COPYRIGHT.md](COPYRIGHT.md) for further details.
+
+Production rates and work records are entered by users and are not
+included as confidential employer data in the application source code.
+
+Third-party materials remain subject to their respective licenses.
